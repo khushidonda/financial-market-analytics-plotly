@@ -1,0 +1,20 @@
+* { box-sizing: border-box; }
+body { margin: 0; }
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.1); border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(255,255,255,0.2); }
+
+.Select-control { background-color: rgba(255,255,255,0.03) !important; border: 1px solid rgba(255,255,255,0.1) !important; color: white !important; border-radius: 8px !important; }
+.Select-value-label { color: white !important; }
+.Select-menu-outer { background-color: #1E293B !important; border: 1px solid rgba(255,255,255,0.1) !important; color: white !important; border-radius: 8px !important; margin-top: 4px !important; overflow: hidden; }
+.Select-option { background-color: transparent !important; color: #cbd5e1 !important; padding: 10px 12px !important; }
+.Select-option:hover { background-color: rgba(255,255,255,0.05) !important; color: white !important; }
+.Select-clear-zone:hover { color: #f87171 !important; }
+.Select-arrow-zone:hover { color: white !important; }
+.Select--multi .Select-value { background-color: rgba(59,130,246,0.2) !important; border: 1px solid rgba(59,130,246,0.3) !important; color: white !important; border-radius: 6px !important; }
+.Select--multi .Select-value-icon { border-right: 1px solid rgba(59,130,246,0.3) !important; }
+.Select--multi .Select-value-icon:hover { background-color: rgba(239,68,68,0.2) !important; color: #f87171 !important; }
+
+.fade-in { animation: fadeIn 0.4s ease-out forwards; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
